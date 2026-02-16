@@ -1,0 +1,66 @@
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.csproj.AssemblyReference.cache
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.Form1.resources
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.csproj.GenerateResource.cache
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.AssemblyInfoInputs.cache
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.AssemblyInfo.cs
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.csproj.CoreCompileInputs.cache
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Game.exe
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Game.deps.json
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Game.runtimeconfig.json
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Game.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Game.pdb
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Audio.OpenAL.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Compute.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Core.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Graphics.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Input.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Mathematics.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.Common.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.Desktop.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.GraphicsLibraryFramework.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\runtimes\linux-x64\native\libglfw.so.3
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\runtimes\osx-arm64\native\libglfw.3.dylib
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\runtimes\osx-x64\native\libglfw.3.dylib
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\runtimes\win-x64\native\glfw3.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\runtimes\win-x86\native\glfw3.dll
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.csproj.Up2Date
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.dll
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\refint\Game.dll
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.pdb
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\Game.genruntimeconfig.cache
+E:\Projects Visual\Game\Game\obj\Debug\net10.0-windows\ref\Game.dll
+E:\Projects Visual\Game\Game\bin\Debug\net10.0-windows\Shaders\default.frag
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Game.exe
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Shaders\default.frag
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Game.deps.json
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Game.runtimeconfig.json
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Game.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\Game.pdb
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Audio.OpenAL.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Compute.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Core.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Graphics.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Input.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Mathematics.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.Common.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.Desktop.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\OpenTK.Windowing.GraphicsLibraryFramework.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\runtimes\linux-x64\native\libglfw.so.3
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\runtimes\osx-arm64\native\libglfw.3.dylib
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\runtimes\osx-x64\native\libglfw.3.dylib
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\runtimes\win-x64\native\glfw3.dll
+C:\Users\MA\Downloads\Game\Game\bin\Debug\net10.0-windows\runtimes\win-x86\native\glfw3.dll
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.csproj.AssemblyReference.cache
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.Form1.resources
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.csproj.GenerateResource.cache
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.AssemblyInfoInputs.cache
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.AssemblyInfo.cs
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.csproj.CoreCompileInputs.cache
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.csproj.Up2Date
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.dll
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\refint\Game.dll
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.pdb
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\Game.genruntimeconfig.cache
+C:\Users\MA\Downloads\Game\Game\obj\Debug\net10.0-windows\ref\Game.dll
